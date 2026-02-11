@@ -1,0 +1,18 @@
+*{
+   margin : 0;
+   padding : 0; 
+}
+
+.productList{
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+    margin-top: 25px;
+}
+
+.productCard{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    border: 1px solid black;
+}
