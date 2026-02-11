@@ -8,6 +8,8 @@
     flex-direction: row;
     gap: 50px;
     margin-top: 25px;
+    max-width: 100%;
+    flex-wrap: wrap;
 }
 
 .productCard{

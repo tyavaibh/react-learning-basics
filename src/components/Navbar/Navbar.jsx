@@ -6,6 +6,7 @@ const Navbar = () => {
         <nav className="navbar">
             <Link to="/" className="navItems">Home</Link>
             <Link to="/product-list" className="navItems">Product List</Link>
+            <Link to="/users" className="navItems">Users</Link>
         </nav>
     )
 }
